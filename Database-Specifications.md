@@ -1,1 +1,0 @@
-This is the home page for the DB-Poultry DBMS's database specifications.

@@ -1,0 +1,45 @@
+# Deleting
+To maintain the integrity of the DBMS a deleting a record is **not possible** under any circumstance. The only time the user can "delete" a record is given by the constraint below:
+1. Record to delete is **created** today.
+2. Record to delete is **dated** today.
+
+If the record to be deleted meets the two criteria mentioned above, then that record may be deleted. It is obvious that this is more of an "undo" than a delete; following this, henceforth it shall be referred to as such.
+
+# Updating
+Furthermore, updating a table's column is **not possible** under any circumstance. All records created are **final** (of course, as mentioned above, undoing its creation is possible).
+
+The only instance where updating is necessary is for the `Retrieved` column of the `Supply_Record`. Since the `Retrieved` Boolean column starts as `false`, but it can be updated to `true`. However, going back from `true` to `false` is not possible (but again, undoing the change from `false` to `true` is possible).
+
+# Inserting in-between two dates
+As evident, majority of the DBMS is reliant on the **dates** of the data. 
+
+**It is assumed and agreed upon that the users will track the tables daily** (as the DBMS is design in such way). However, wiggle room will be provided to the user by allowing them to insert records in-between two dates or a missed day of recording.
+
+But, the developers emphasize that this feature is only to be used for instances where the data is not recorded for that day. The database is designed such that all data inserted for that day is *from* that day, not another day.
+
+Inserting data in-between two dates requires further checks on data integrity and validation. Below are the techniques that allow for data to be inserted in-between.
+
+## `Flock_Details`
+It is possible for the user to insert a `Flock_Detail` (henceforth, `FD`) in-between two pre-existing `FDs`.
+
+Recall that for  `FD` to be inserted, the user will first pick the `Flock`. Once done, the user will be able to insert an `FD` anywhere in the range of that `Flock` as long as it is
+- Within the scope of that `Flock`; and 
+- Does not overlap with another `FD` or a different `Flock`.
+
+Hence, inserting an `FD` in-between two dates follows this same idea: the user can only insert an `FD` as long as it is within scope of the `Flock` and does not overlap with another `FD` of that `Flock`. **Furthermore, the `Depleted_Count` column must allow for all pre-existing `FDs` to make sense and exist.**
+
+That is, given the `FD` table of the `Flock` with 10 as the `Starting_Count` :
+
+| FD_Date | `Depleted_Count` |
+| ------- | ---------------- |
+| `X`     | 0                |
+| `X+1`   | 0                |
+| `X+2`   | 0                |
+| `X+4`   | 3                |
+| `X+5`   | 0                |
+
+Notice that `FD_Date` at `X+3` is missing, hence the user can insert the missing `FD` in-between `X+2` and `X+4`. However, the `Depleted_Count` of that `FD` must allow for the depleted count of all `FD_Date =/= X+3` to make sense. That is,
+
+![equation](https://github.com/user-attachments/assets/a98bb46b-a1e8-4f3b-97f6-7b8732b97f85)
+
+It follows that the possible `Depleted_Count` of the `FD` to be inserted is `[0,7]`.
