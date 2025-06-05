@@ -1,4 +1,4 @@
-# Flock
+# `Flock`
 
 The `Flock` table has three columns:
 1. `Flock_ID` (PK), it is set as a `SERIAL` type to allow for auto-incrementing the PK.
@@ -16,7 +16,7 @@ CREATE TABLE
     );
 ```
 
-# Flock_Details
+# `Flock_Details`
 
 The `Flock_Details` table has five columns:
 1. `Flock_Details_ID` (PK; usually abbreviated as `fd_ID`), it is set as a `SERIAL` type to allow for auto-incrementing the PK.
@@ -38,7 +38,7 @@ CREATE TABLE
     );
 ```
 
-# Supply_Record
+# `Supply_Record`
 
 The `Supply_Record` has six columns:
 1. `Supply_ID` (PK; usually abbreviated as `sr_ID`), it is set as `SERIAL` to allow for auto-incrementing the PK.
@@ -59,7 +59,7 @@ CREATE TABLE
         FOREIGN KEY (Supply_Type_ID) REFERENCES Supply_Type (Supply_Type_ID) ON DELETE CASCADE
     );
 ```
-# Supply_Type
+# `Supply_Type`
 
 The `Supply_Type` allows for dynamically typing a `Supply_Record`; it allows the user to add a new `Supply_Type` when needed. The `Supply_Type` has three columns:
 1. `Sypply_Type_ID` (PK; usually abbreviated as `st_ID`), it is set as a `SERIAL` to allow for auto-incrementing the PK.
