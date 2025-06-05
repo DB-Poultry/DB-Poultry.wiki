@@ -15,7 +15,7 @@ As evident, majority of the DBMS is reliant on the **dates** of the data.
 
 **It is assumed and agreed upon that the users will track the tables daily** (as the DBMS is design in such way). However, wiggle room will be provided to the user by allowing them to insert records in-between two dates or a missed day of recording.
 
-But, the developers emphasize that this feature is only to be used for instances where the data is not recorded for that day. The database is designed such that all data inserted for that day is *from* that day, not another day.
+But, the developers emphasize that this feature is only to be used for instances where the data is not recorded for that day. The database is designed such that all data inserted for that day is *from* that day, not another day. In other words, this feature is meant only to back-fill missed data, not to introduce data retroactively from unrelated days.
 
 Inserting data in-between two dates requires further checks on data integrity and validation. Below are the techniques that allow for data to be inserted in-between.
 
