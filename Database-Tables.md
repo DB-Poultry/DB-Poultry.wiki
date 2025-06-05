@@ -24,7 +24,7 @@ The `Flock_Details` table has five columns:
 3. `FD_Date`, is a unique `DATE` that is also not null. This defines the date when the `Flock_Details` was recorded. This date is unique as there can only be one `Flock_Details` per day; that is, they can only record the `Flock_Details` once a day.
 4. `Depleted_Count`, is an `INTEGER` with the constraint that it is non-negative. This defines how many chickens died during that day. This value is not updated and does not change for the entire lifetime of the column.
 
-> Special specifications regarding the insertion of `Flock_Details` is discussed in detail in (insert link here).
+> Special specifications regarding the insertion of `Flock_Details` is discussed in detail in [Maintaining Integrity -> `Flock_Details`](https://github.com/CSSWENGS18Group9/DB-Poultry/wiki/Maintaining-Integrity#flock_details).
 
 Below is the database definition of the table:
 ```sql
