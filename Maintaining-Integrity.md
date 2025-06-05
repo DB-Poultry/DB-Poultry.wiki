@@ -40,6 +40,8 @@ That is, given the `FD` table of the `Flock` with 10 as the `Starting_Count` :
 
 Notice that `FD_Date` at `X+3` is missing, hence the user can insert the missing `FD` in-between `X+2` and `X+4`. However, the `Depleted_Count` of that `FD` must allow for the depleted count of all `FD_Date =/= X+3` to make sense. That is,
 
-![equation](https://github.com/user-attachments/assets/a98bb46b-a1e8-4f3b-97f6-7b8732b97f85)
+```math
+		\sum_{i=\texttt{FD_DATE } \ne \texttt{ X+3}}\texttt{Depleted_Count}_i + \texttt{Depleted_Count}_\texttt{X+3} \leq \texttt{Starting_Count}
+```
 
 It follows that the possible `Depleted_Count` of the `FD` to be inserted is `[0,7]`.
