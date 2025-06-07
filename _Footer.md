@@ -13,5 +13,6 @@ Hopefully our client does not use an Apple Silicon Mac because JavaFX sucks on t
 Note To Self:
 -Begin work on preparing my computer to work on UI 
 -Maybe it would be useful in the future to have an in-person visit to DB Poultry, if it is possible and when everyone is available.
+-For future scrum meetings I will organize them into a more organized template that will track the notes from each team.
 
 ***
