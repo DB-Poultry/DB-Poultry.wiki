@@ -1,0 +1,1 @@
+This page is where the Scrum Master Compiles meeting notes from Daily Scrums
