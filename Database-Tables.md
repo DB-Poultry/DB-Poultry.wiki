@@ -63,14 +63,14 @@ CREATE TABLE
 
 The `Supply_Type` allows for dynamically typing a `Supply_Record`; it allows the user to add a new `Supply_Type` when needed. The `Supply_Type` has three columns:
 1. `Sypply_Type_ID` (PK; usually abbreviated as `st_ID`), it is set as a `SERIAL` to allow for auto-incrementing the PK.
-2. `Supply_Name` is a `TEXT` field that denotes the type of supply (e.g., Feed, Medicine, among others). This value is not updated and does not change for the entire lifetime of the column.
+2. `Supply_Name` is a `TEXT` field that denotes the type of supply (e.g., Feed, Medicine, among others). This value is not updated and does not change for the entire lifetime of the column. Each `Supply_Name` is unique; that is, for every `Supply_Type` in the database, that is only for a single supply. For instance, if we have a `Supply_Type` with the name "Rice" and another with the name "Chicken Feed" then for every data insert that is a chicken feed, every data insert of chicken feed will be using the `Supply_Type` with the name "Chicken Feed"
 3. `Unit` is a `VARCHAR(12)` field that denotes the unit of measurement used (S.I. units cm or ml; discrete units like sacks or bottles). This value is not updated and does not change for the entire lifetime of the column.
 
 ```sql
 CREATE TABLE
-    Supply_Type (
-        Supply_Type_ID SERIAL PRIMARY KEY,
-        Supply_Name TEXT,
-        Unit VARCHAR(12) 
-    );
+    Supply_Type (
+        Supply_Type_ID SERIAL PRIMARY KEY,
+        Supply_Name TEXT UNIQUE NOT NULL CHECK (Supply_Name <> ''),
+        Unit VARCHAR(12) NOT NULL CHECK (Unit <> '') 
+    );
 ```
