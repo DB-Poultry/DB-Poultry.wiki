@@ -16,3 +16,19 @@ Note To Self:
 -For future scrum meetings I will organize them into a more organized template that will track the notes from each team.
 
 ***
+
+# Daily Scrum - 06-09-2025
+
+Devs: 
+* Still finalizing the views 
+* The views are final, just need to code it. 
+* No issues with finalizing the views. Just takes time. 
+
+Design: 
+* Working the supplies 
+* There is already a partial figma mock-up
+* JavaFX not working on M1 is final. Thankfully clients are not using M1 Macs
+
+QA:
+* Need to re-test the Create Supply record
+* Still working on leftover Sprint 1 backlog items to be tested.
