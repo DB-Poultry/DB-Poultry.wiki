@@ -17,7 +17,7 @@ Note To Self:
 
 ***
 
-# Daily Scrum - 06-09-2025
+# Daily Scrum - 06-9-2025
 
 Devs: 
 * Still finalizing the views 
@@ -32,3 +32,19 @@ Design:
 QA:
 * Need to re-test the Create Supply record
 * Still working on leftover Sprint 1 backlog items to be tested.
+
+***
+# Daily Scrum - 06-11-2025
+
+Devs
+* Done with all Sprint 2 backlog items
+* Zhean will work on backups first
+* If we have the time we can begin working on the reports 
+
+QA 
+* Still testing
+* Progress is slow due to CSNETWK quiz 
+
+Design 
+* Same reports as yesterday
+* Some adjustments have been made to the existing UI
