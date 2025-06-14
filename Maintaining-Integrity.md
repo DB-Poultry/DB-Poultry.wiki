@@ -10,16 +10,16 @@ Furthermore, updating a table's column is **not possible** under any circumstanc
 
 The only instance where updating is necessary is for the `Retrieved` column of the `Supply_Record`. Since the `Retrieved` Boolean column starts as `false`, but it can be updated to `true`. However, going back from `true` to `false` is not possible (but again, undoing the change from `false` to `true` is possible).
 
-# Inserting in-between two dates
+# Inserting
 As evident, majority of the DBMS is reliant on the **dates** of the data. 
 
 **It is assumed and agreed upon that the users will track the tables daily** (as the DBMS is design in such way). However, wiggle room will be provided to the user by allowing them to insert records in-between two dates or a missed day of recording.
 
 But, the developers emphasize that this feature is only to be used for instances where the data is not recorded for that day. The database is designed such that all data inserted for that day is *from* that day, not another day. In other words, this feature is meant only to back-fill missed data, not to introduce data retroactively from unrelated days.
 
-Inserting data in-between two dates requires further checks on data integrity and validation. Below are the techniques that allow for data to be inserted in-between.
+We introduce some special case for inserting for `Flock_Details`, while for `Supply_Record` we did not introduce insertion rules. That is, for `Supply_Record` you can only insert only after the most recent `Supply_Record`. This is because `Supply_Record` data columns are heavily related to each other, while in `Flock_Details` each record is independent (or somewhat independent) from each other.
 
-## `Flock_Details`
+## `Flock_Details`: Inserting In-Between two Dates
 It is possible for the user to insert a `Flock_Detail` (henceforth, `FD`) in-between two pre-existing `FDs`.
 
 Recall that for  `FD` to be inserted, the user will first pick the `Flock`. Once done, the user will be able to insert an `FD` anywhere in the range of that `Flock` as long as it is
@@ -48,6 +48,3 @@ It follows that the possible `Depleted_Count` of the `FD` to be inserted is `[0,
 
 ## `Flock`, `Supply_Record`, and `Supply_Type`
 
-This integrity problem is not applicable for `Flock` and `Supply_Record`. A different insertion is required.
-
-As long as data validations pass, there is no further requirement for maintaining integrity for inserting a `Supply_Type`. 
