@@ -48,3 +48,19 @@ QA
 Design 
 * Same reports as yesterday
 * Some adjustments have been made to the existing UI
+
+***
+# Daily Scrum - 06-13-2025
+
+Devs
+* Finished supply types
+* Now working on supply records
+* Working on database backup
+
+Design, QA 
+* No progress today to prepare for CSNETWK Midterms 
+
+
+***
+# Daily Scrum - 06-14-2025
+
