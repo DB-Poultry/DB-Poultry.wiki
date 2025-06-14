@@ -45,3 +45,9 @@ Notice that `FD_Date` at `X+3` is missing, hence the user can insert the missing
 ```
 
 It follows that the possible `Depleted_Count` of the `FD` to be inserted is `[0,7]`.
+
+## `Flock`, `Supply_Record`, and `Supply_Type`
+
+This integrity problem is not applicable for `Flock` and `Supply_Record`. A different insertion is required.
+
+As long as data validations pass, there is no further requirement for maintaining integrity for inserting a `Supply_Type`. 
