@@ -64,3 +64,20 @@ Design, QA
 ***
 # Daily Scrum - 06-14-2025
 
+Devs 
+* Still working on database backup. Needs understanding of how to ship the final product. 
+* Database backup is presently on hold until Monday. 
+* Will work on the shipping process for the application, Zhean will continue wokring on the database backup.
+*  
+
+QA
+* Now testing supply types submitted by devs
+* Will work on remaining three testing items tonight and tomorrow
+* Bugs in the test file. 
+
+Design 
+* Will grind this weekend
+* Will finish the views for supplies this weekend hopefully
+* Will send logo draft to client for approval.
+
+There will be a temporary change to the daily scrum, having it at 1PM for Midterms week. Stephen and Justin have classes at this time, so their respective teams will report on their behalf in the meantime. 
