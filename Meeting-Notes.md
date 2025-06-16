@@ -81,3 +81,16 @@ Design
 * Will send logo draft to client for approval.
 
 There will be a temporary change to the daily scrum, having it at 1PM for Midterms week. Stephen and Justin have classes at this time, so their respective teams will report on their behalf in the meantime. 
+
+
+***
+# Daily Scrum - 06-16-2025
+
+Devs
+* None so far.
+
+QA
+* No issues encountered so far from testing, but not yet completed.
+
+Design
+* Lots progress on the UI
