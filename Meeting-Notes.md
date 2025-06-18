@@ -93,4 +93,30 @@ QA
 * No issues encountered so far from testing, but not yet completed.
 
 Design
-* Lots progress on the UI
+* Still working on supplies UI. Working on going back to current history after viewing date/supply history
+
+***
+# Daily Scrum - 06-17-2025
+
+Devs
+* To be updated
+
+QA
+* To be updated
+
+Design
+* To be updated. 
+
+***
+# Daily Scrum - 06-18-2025
+
+Our Sprint 2 presentation will be tomorrow. Fortunately, the backend and most of the front end is complete and we will be able to present a working prototype to sir tomorrow.
+
+Devs
+* Packaging is still in progress, but is "almost done."
+
+QA
+* Still testing Model, view, and controller for supplies. All sprint 1 backlog items are completed.
+
+Design
+* To be updated. 
