@@ -1,5 +1,6 @@
 # Deleting
 To maintain the integrity of the DBMS a deleting a record is **not possible** under any circumstance. The only time the user can "delete" a record is given by the constraint below:
+
 1. Record to delete is **created** today.
 2. Record to delete is **dated** today.
 
@@ -46,5 +47,50 @@ Notice that `FD_Date` at `X+3` is missing, hence the user can insert the missing
 
 It follows that the possible `Depleted_Count` of the `FD` to be inserted is `[0,7]`.
 
-## `Flock`, `Supply_Record`, and `Supply_Type`
+## `Supply_Record`: Inserting AFTER the most recent `Supply_Record`
 
+We can only insert a `Supply_Record` (henceforth, `SR`) only after the most recent `SR`.
+
+If we have an $\texttt{SR}_i$ with $\texttt{SR}_j.\texttt{date}$ = $x$ we can only insert another $\texttt{SR}_j$ if $\texttt{SR}_j.\texttt{date}$ = $y$ where $x.\texttt{before}(y)$
+
+### Scope of `Supply_Records`
+
+A scope of supply record is first filtered by its `SR.Supply_Type_ID`; that is, every `SR` in a scope has the same `Supply_Type_ID`.
+
+A scope starts at the very first `SR` created that is after a Retrieved Date. If no Retrieved Date exists, the scope starts at the first `SR`.
+
+And the scope ends at the selected date of the user.
+
+Example,
+
+| SR     | (`Supply_Type_ID`, Date, Retrieved) |
+|--------|-------------------------------------|
+| `X`    | (1, k, false)                       |
+| `X+1`  | (1, k + 1, false)                   |
+| `X+2`  | (1, k + 2, true)                    |
+| `X+3`  | (1, k + 3, false)                   |
+| `X+4`  | (1, k + 4, false)                   |
+
+
+- If the user checks the `SR` scope at date $k+1$, the range is $[X, X+1]$.
+- If the user checks the `SR` scope at date $k+4$, the range is $[X+4, X+5]$
+
+Another example,
+| SR     | (`Supply_Type_ID`, Date, Retrieved) |
+|--------|-------------------------------------|
+| `X`    | (1, k, false)                       |
+| `X+1`  | (2, k + 1, false)                   |
+| `X+2`  | (2, k + 2, false)                   |
+| `X+3`  | (1, k + 1, false)                   |
+| `X+4`  | (1, k + 2, false)                   |
+| `X+5`  | (1, k + 3, false)                   |
+| `X+6`  | (1, k + 10, true)                   |
+| `X+7`  | (2, k + 10, true)                   |
+| `X+8`  | (2, k + 11, false)                  |
+| `X+9`  | (1, k + 11, false)                  |
+| `X+10` | (1, k + 12, false)                  |
+| `X+11` | (1, k + 13, false)                  |
+
+- If the user checks the `SR` scope at date $k+2$, we get two scopes. The first scope is $[X, X+4] -$ { $X+1, X+2$ } since these dates have `Supply_Type_ID` = 2. The second scope is $[X+1, X+2]$.
+- If the user checks the `SR` scope at date $k+1$, we again get two scopes: $[X]$ and $[X+1] -$ { $X+1$ }
+- If the user checks the `SR` scope at date $K+100$, we again get two scopes: $[X+8]$ and $[X+9, X+11] - $ { $X+8$ }.
