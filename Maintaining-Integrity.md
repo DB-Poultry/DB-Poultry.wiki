@@ -18,7 +18,9 @@ As evident, majority of the DBMS is reliant on the **dates** of the data.
 
 But, the developers emphasize that this feature is only to be used for instances where the data is not recorded for that day. The database is designed such that all data inserted for that day is *from* that day, not another day. In other words, this feature is meant only to back-fill missed data, not to introduce data retroactively from unrelated days.
 
-We introduce some special case for inserting for `Flock_Details`, while for `Supply_Record` we did not introduce insertion rules. That is, for `Supply_Record` you can only insert only after the most recent `Supply_Record`. This is because `Supply_Record` data columns are heavily related to each other, while in `Flock_Details` each record is independent (or somewhat independent) from each other.
+We introduce some special case for inserting for `Flock_Details` and `Supply_Record`.
+
+For `Flock` and `Supply_Type` the ordinary rules for insertion apply. That is, the constraints must be followed before insertion.
 
 ## `Flock_Details`: Inserting In-Between two Dates
 It is possible for the user to insert a `Flock_Detail` (henceforth, `FD`) in-between two pre-existing `FDs`.
