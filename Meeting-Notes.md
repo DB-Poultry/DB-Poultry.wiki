@@ -120,3 +120,18 @@ QA
 
 Design
 * To be updated. 
+
+***
+# Daily Scrum - 06-23-2025
+
+This meeting lasted for like 3 minutes which should be a new record or something.
+
+Devs 
+* Justin Ching tested mortality rate reports
+* Zhean worked on backups but are still on progress. 
+
+QA
+* No reports for today. 
+
+Design 
+* No reports for today. Was busy with CSMODEL.
