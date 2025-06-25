@@ -1,8 +1,7 @@
 # Deleting
 To maintain the integrity of the DBMS a deleting a record is **not possible** under any circumstance. The only time the user can "delete" a record is given by the constraint below:
 
-1. Record to delete is **created** today.
-2. Record to delete is **dated** today.
+If it is the **most recent action** (this supersedes the above rules).
 
 If the record to be deleted meets the two criteria mentioned above, then that record may be deleted. It is obvious that this is more of an "undo" than a delete; following this, henceforth it shall be referred to as such.
 
