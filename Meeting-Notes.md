@@ -135,3 +135,20 @@ QA
 
 Design 
 * No reports for today. Was busy with CSMODEL.
+
+***
+# Daily Scrum - 06-25-2025
+
+This is our longest meeting and it was like 90% nonsense
+
+Devs 
+* Zhean and Jaztin swapped roles.
+* Jaztin will work on backup while Zhean will do resting.
+* Zhean has carpal tunnel syndrome despite having a split keyboard for whatever reason
+*
+
+QA
+* Zhean is now doing QA testing.
+
+Design
+* View for Generate Reports is done.
