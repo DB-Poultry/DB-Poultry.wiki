@@ -165,7 +165,8 @@ QA
 * Zhean focused on performance testing. He created a plan for the performance test and is trying to generate sample data for performance testing. 
 * He will create 1000 dummy data for every table and measure how long it takes to process each CRUD function. 
 * His overall goal is to test 2000-10000 data to see and crashes or failures when processing big datasets. 
-* Not much coding yet, focused more on planning. 
+* Not much coding yet, focused more on planning.
+* Stephen will test code on generating reports on mortality rate tonight. 
 
 Design 
 * Working on Figma for the mockup final UI. It uses the same file. 
