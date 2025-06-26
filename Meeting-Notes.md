@@ -159,6 +159,7 @@ Design
 Devs
 * Justin Ching opened a new branch and has begun work on controllers for retrieving. 
 * Will work soon on mortality rate controller after working on the retrieve controller. 
+* SK will work on mortality rate controller tonight.
 
 QA
 * Zhean focused on performance testing. He created a plan for the performance test and is trying to generate sample data for performance testing. 
