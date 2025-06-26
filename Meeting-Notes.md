@@ -152,3 +152,23 @@ QA
 
 Design
 * View for Generate Reports is done.
+
+***
+# Daily Scrum - 06-26-2025
+
+Devs
+* Justin Ching opened a new branch and has begun work on controllers for retrieving. 
+* Will work soon on mortality rate after working on the retrieve controller. 
+
+QA
+* Zhean focused on performance testing. He created a plan for the performance test and is trying to generate sample data for performance testing. 
+* He will create 1000 dummy data for every table and measure how long it takes to process each CRUD function. 
+* His overall goal is to test 2000-10000 data to see and crashes or failures when processing big datasets. 
+* Not much coding yet, focused more on planning. 
+
+Design 
+* Working on Figma for the mockup final UI. It uses the same file. 
+* Suggestions from SK are being implemented on the update supplies. 
+* Users will be able to pick an image for a specific supply. Right now there are only placeholder items. 
+* They will begin implementing new design choices in their branch. 
+
