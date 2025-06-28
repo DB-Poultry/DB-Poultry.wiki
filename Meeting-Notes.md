@@ -192,3 +192,29 @@ QA
 Design
 * Still working on mockup ui and selection image for supplies.
 * They will research on making selectipn pop ups.
+
+***
+# Daily Scrum - 06-28-2025
+
+Starting next week, we will switch to a lighter scrum schedule to having 1:00PM Meetings on Monday, Wednesday, and Friday only. However, all days will still require reports from the different teams in the form of messages in the Discord. 
+
+Devs
+* Justin fixed various errors found during testing. Will work on Retrieve Controller soon.
+* Primarily fixed errors where functions in mortality rate where functions that returned certain mortality rate attributes returned null. 
+* These were primarily fixed using checkers for null values.
+* Justin will work on the Retrieve Controller next.
+* Jaztin got the DB Backups working. However, is still subject to testing as the DBs are still empty. However, the backups generated correctly.
+* SK just finished making controllers for retrieving supplies. 
+* They forgot to work on Undo functions for CRUD. Justin will work on this. 
+
+QA
+* Zhean finished testing flock details. "It's all good for me." 
+* Zhean will compile documentation for the test results. 
+* Also Zhean's carpal tunnel finally healed but he think's he'll get neck-down paralysis soon.
+
+Design
+* Keisha is working on grids for the display of supplies. 
+* Instead of a drop-down menu for supplies, a grid will be displayed for 
+* The grid will be more difficult than the drop-down but it should be managebale.
+* Meg will soon work on adding pop-ups for errors and record creation.
+***
