@@ -175,7 +175,7 @@ Design
 * They will begin implementing new design choices in their branch. 
 
 ***
-# Daily Scrum 06-27-2025
+# Daily Scrum - 06-27-2025
 
 Note to self: Record tests in a docs like in prog.
 
