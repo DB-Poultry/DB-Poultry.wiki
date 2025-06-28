@@ -174,3 +174,21 @@ Design
 * Users will be able to pick an image for a specific supply. Right now there are only placeholder items. 
 * They will begin implementing new design choices in their branch. 
 
+***
+# Daily Scrum 06-27-2025
+
+Note to self: Record tests in a docs like in prog.
+
+Devs
+* Justin was out the whole day and will work on Retrieve controller tomorrow.
+* SK finished mortality rate controller. SK is working on design now
+* Jaztin is working on DB backups. Only starting now due to Arch2 midterms.
+
+QA
+* All performance tests are looking "amazing." The app is very fast. Noted a 50K data insertion accomplished in 3 seconds.
+* Only remaining performance test are flock details.
+* Zhen's carpal tunnel got worse
+
+Design
+* Still working on mockup ui and selection image for supplies.
+* They will research on making selectipn pop ups.
