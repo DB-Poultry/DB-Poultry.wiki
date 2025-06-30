@@ -214,7 +214,25 @@ QA
 
 Design
 * Keisha is working on grids for the display of supplies. 
-* Instead of a drop-down menu for supplies, a grid will be displayed for 
+* Instead of a drop-down menu for supplies, a grid will be displayed for supply icons.
 * The grid will be more difficult than the drop-down but it should be managebale.
 * Meg will soon work on adding pop-ups for errors and record creation.
+***
+# Daily Scrum - 06-30-2025
+
+Devs
+* Began work on Undo functions. Right now there is one for Create flock. 
+* SK finished work on Retrieve Controller. Now open for testing.
+* Jaztin added a function for testing DB Backups primarily for restoring a backup. Otherwise it's still for testing. 
+*
+
+QA
+* Zhean is done with testing performance and but still working on documenting the testing.
+
+Design 
+* SK managed to get supply icon grid working and is reflecting on the back-end side. However, wants to add functionality for adding icons.
+* Meg finished making pop-ups for adding, deleting, retrieving supplies. Also for flock details.
+* UI will continue working on mockup UI and "umbumming" everything. 
+* Also began using CSS to make everything uniform.
+
 ***
