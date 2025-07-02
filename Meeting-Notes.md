@@ -224,7 +224,6 @@ Devs
 * Began work on Undo functions. Right now there is one for Create flock. 
 * SK finished work on Retrieve Controller. Now open for testing.
 * Jaztin added a function for testing DB Backups primarily for restoring a backup. Otherwise it's still for testing. 
-*
 
 QA
 * Zhean is done with testing performance and but still working on documenting the testing.
@@ -236,3 +235,16 @@ Design
 * Also began using CSS to make everything uniform.
 
 ***
+# Daily Scrum - 07-01-2025
+
+Devs
+* Backups are done and g for testing.
+* Undo functions for flock details are done. Will continue working on the other undo functions later.
+
+QA
+* Just needs to test the pop-ups and the backups. 
+* Zhean finished sending the documentation for performance reports. 
+* However, Zhean said some minor things need to be changed next sprint.
+
+Design
+* Mock UI is going well, and it has been partially implemented in the code. 
