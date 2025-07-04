@@ -248,3 +248,17 @@ QA
 
 Design
 * Mock UI is going well, and it has been partially implemented in the code. 
+
+***
+
+# Daily Scrum - 07-04-2025 
+
+Devs
+* Undo CRUD functions are finished and good for testing.
+
+QA
+* Backup testing is also done. So is pop-up testing
+
+Design
+* Plenty of edits, especially with the tables. Worked on making the tables look better. 
+* They are currently working on making the UI more computer-like instead of computer-based.
