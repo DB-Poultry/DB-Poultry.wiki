@@ -262,3 +262,18 @@ QA
 Design
 * Plenty of edits, especially with the tables. Worked on making the tables look better. 
 * They are currently working on making the UI more computer-like instead of computer-based.
+
+***
+# Daily Scrum - 07-04-2025 
+
+Note to self: will make docs for testing tomorrow.
+
+Devs 
+* SK will be adding undo controllers.
+
+QA
+* Finished testing back end for undo functionality.
+
+Design 
+* Divided tasks for final mockup UI. 
+* Will coordinate with QA to update user flow.
