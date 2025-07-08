@@ -277,3 +277,20 @@ QA
 Design 
 * Divided tasks for final mockup UI. 
 * Will coordinate with QA to update user flow.
+
+
+***
+# Daily Scrum - 07-08-2025 
+
+Devs 
+* Stephen will test undo in GUI side 
+
+QA 
+* Undo finished testing but not in GUI 
+* Job made a testing doc but all test functions return fail to me for some reason all tests fail for some reason. 
+* Zhean said the tests all passed so while I find a fix for this Jaztin will run his own tests. Will try looping in Zen as well. 
+* We can also just logic our way into filling these out since Zhean says they passed but that is not ideal
+
+Design 
+* Made slight adjustments. Home pages for different Supply and Flock has been removed and will instead default immediately to Create Flock and Create Supply.
+* This should not affect our user flow diagrams as all the options are still visible in this screen, so it's functionally the same as the home screens in our temporary UI just with Create functionality as well.
