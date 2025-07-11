@@ -294,3 +294,19 @@ QA
 Design 
 * Made slight adjustments. Home pages for different Supply and Flock has been removed and will instead default immediately to Create Flock and Create Supply.
 * This should not affect our user flow diagrams as all the options are still visible in this screen, so it's functionally the same as the home screens in our temporary UI just with Create functionality as well.
+
+***
+# Daily Scrum - 07-011-2025 
+
+Devs
+* New backlog item: revising the database to include new constraints to make it faster
+* Zhean made all strings a fixed size
+* Database needs to be revised to meet client's new requirement of only accounting for the current count.
+
+QA
+*
+
+Design
+* In the various grids, the functionality to edit counts will be built into the screen instead of having it lead to a separate screen. 
+* Pop-ups should say "ok" instead of close. 
+* We are doing away with the grid layout in the supplies. as to make space for fucntionaity to edit supplies and view history.
