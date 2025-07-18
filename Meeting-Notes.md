@@ -310,3 +310,15 @@ Design
 * In the various grids, the functionality to edit counts will be built into the screen instead of having it lead to a separate screen. 
 * Pop-ups should say "ok" instead of close. 
 * We are doing away with the grid layout in the supplies. as to make space for fucntionaity to edit supplies and view history.
+
+***
+# Daily Scrum - 07-18-2025
+
+* Currently working on implementing revisions based on client's comments (i.e. current counts and stuff)
+* Zhean finished performance test revisions
+* Also finished supply types revisions
+* Date constraint revisions are done.
+* Zhean will work on implementing chicken feed types
+* SK finished supply type controller 
+* UI will work on distributing tasks
+* Pop ups are not yet finalized. Try to get them finalized on monday. 
