@@ -330,6 +330,7 @@ Design
 * Notifications still need to be implemented 
 * SK did most of the implementing of the UI.
 * Mockup is finalized and assignments to be done tonight for implementing the UI
+
 content_create_flock_details.fxml + content_create_new_flock.fxml - Keisha 
 content_view_flock.fxml - Meg
 content_view_flock_details.fxml - Jaztin
