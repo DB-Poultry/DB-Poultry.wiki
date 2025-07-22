@@ -322,3 +322,11 @@ Design
 * SK finished supply type controller 
 * UI will work on distributing tasks
 * Pop ups are not yet finalized. Try to get them finalized on monday. 
+
+***
+# Daily Scrum - 07-22-2025
+
+* All developer backlog items are done
+* Notifications still need to be implemented 
+* Mockup is finalized and assignments to be done tonight for implementing the UI
+* SK did most of the implementing of the UI.
