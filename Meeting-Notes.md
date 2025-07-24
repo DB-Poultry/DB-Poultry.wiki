@@ -334,3 +334,13 @@ Design
 content_create_flock_details.fxml + content_create_new_flock.fxml - Keisha 
 content_view_flock.fxml - Meg
 content_view_flock_details.fxml - Jaztin
+
+***
+
+# Daily Scrum - 7-24-2025
+
+* Meg, Jaztin, and Keisha is done with her part 
+* SK needs to connect the UI to the backend 
+* SK is working on the notifications. 
+* Meg made progress on the user manual but it is not complete yet. 
+* Everyone is encouraged to give feedback on the manual.
