@@ -344,3 +344,13 @@ content_view_flock_details.fxml - Jaztin
 * SK is working on the notifications. 
 * Meg made progress on the user manual but it is not complete yet. 
 * Everyone is encouraged to give feedback on the manual.
+
+***
+
+# Daily Scrum - 7-24-2025
+
+* UI is not totally implemented 
+* Meg implemented SRS updates a few days ago. Meg and Jaztin will go over it again
+* Manual is 90% done
+* Presentation is on August 4 instead of this Thursday. 
+* Scrum master will work on testing docs tomorrow
