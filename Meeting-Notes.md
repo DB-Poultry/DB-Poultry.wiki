@@ -347,10 +347,20 @@ content_view_flock_details.fxml - Jaztin
 
 ***
 
-# Daily Scrum - 7-24-2025
+# Daily Scrum - 7-28-2025
 
 * UI is not totally implemented 
 * Meg implemented SRS updates a few days ago. Meg and Jaztin will go over it again
 * Manual is 90% done
 * Presentation is on August 4 instead of this Thursday. 
-* Scrum master will work on testing docs tomorrow
+* Scrum master will work on testing docs tomorrow.
+
+***
+
+# Daily Scrum - 7-29-2025
+* UI is in progress with no progress since last meeting. 
+* Meg needs help in detailing the database backup section of the manual. 
+* Jaztin will help provide the content for that part. 
+* Other than that the manual is almost done. 
+* SRS is done and ready for testing. 
+* Scrum Master's testing doesn't work and all tests constantly fail.
