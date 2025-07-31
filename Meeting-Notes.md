@@ -364,3 +364,13 @@ content_view_flock_details.fxml - Jaztin
 * Other than that the manual is almost done. 
 * SRS is done and ready for testing. 
 * Scrum Master's testing doesn't work and all tests constantly fail.
+
+***
+
+# Daily Scrum - 7-31-2025 
+
+* For testing docs, all the tails (aka tests) keep failing for some reason. 
+* Manual is still being done but DB backups have been implemented and approved by Zhean
+* SK is now working on the flock UI impelmentation.
+* Changes to the user flow need to be made
+* New backlog item: UI for backups. Will be implemented in Figma.
