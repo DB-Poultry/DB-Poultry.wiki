@@ -374,3 +374,12 @@ content_view_flock_details.fxml - Jaztin
 * SK is now working on the flock UI impelmentation.
 * Changes to the user flow need to be made
 * New backlog item: UI for backups. Will be implemented in Figma.
+
+*** 
+
+# Daily Scrum - 8-01-2025
+
+* Only remaining backlog items are the finalized + backup UI, Testing Docs, and Manual. 
+* User Manual is only missing the backup instructions, which is dependent on the backup UI being finalized. 
+* Testing Docs will try to be completed tomorro.w 
+* We will meet again on Sunday to prepare for our presentation on monday.
