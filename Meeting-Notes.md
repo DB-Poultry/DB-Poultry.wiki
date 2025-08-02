@@ -381,5 +381,15 @@ content_view_flock_details.fxml - Jaztin
 
 * Only remaining backlog items are the finalized + backup UI, Testing Docs, and Manual. 
 * User Manual is only missing the backup instructions, which is dependent on the backup UI being finalized. 
-* Testing Docs will try to be completed tomorro.w 
+* Testing Docs will try to be completed tomorrow. 
 * We will meet again on Sunday to prepare for our presentation on monday.
+
+*** 
+
+# Daily Scrum - 8-02-2025
+
+* Our presentation is at 2:30PM on monday
+* Testing docs is still work in progress. Currently needs expected outputs and descriptions. 
+* Keisha finished backup design. SK just needs to connect it.
+* 
+
