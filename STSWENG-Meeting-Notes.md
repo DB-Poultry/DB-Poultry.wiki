@@ -10,6 +10,18 @@
 * QA will need to work on new unit tests for the new database additions
 * Long winded discussion about why we need an env file.
 * We decided that we will not be doing any encryption
-* Log in page and evn file stuff will still get started today
+* Log in page and env file stuff will still get started today
 * Added new backlog item for crud updates to make the backlog more verbose.
 * "Vapes are like cigarettes without the aura."
+
+### DAILY SCRUM - 9/11/2025
+* Jaztin began the meeting by telling everyone he was going to use the bathroom.
+* Discussed what graphs to include in the dashboard
+* Decided on: Bar Graph Mortality Rate, Pie Chart/Donut Chart Dead vs Alive Chickens, 
+* Bar Chart allows user to compare with other flocks regardless of duration.
+* Job will finish the CRUD stuff this weekend
+* Dark Mode UI is still being implemented due to difficulty integrating our red color scheme into dark mode. Green works better but makes it look like Spotify
+* Will make a UI prototype once finished.
+* Mr. Dog did the env stuff and put it in the repo but hasn't tested it yet since he doesn't think it will work yet. 
+* Begin working on MCO1 doc next week.
+
