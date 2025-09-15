@@ -24,4 +24,11 @@
 * Will make a UI prototype once finished.
 * Mr. Dog did the env stuff and put it in the repo but hasn't tested it yet since he doesn't think it will work yet. 
 * Begin working on MCO1 doc next week.
+### DAILY SCRUM - 9/15/2025
+* What financial reports are we going to show the client?
+* Tables showing supply costs in daily, monthly, and yearly intervals
+* See development channel (Jaztin's message) 
+* Mr. Dog will work on the CRUD updates for supply record and flock
+* Will drop the target_weight column in flock
+* We need to work on the MCO1 doc and finish it by Wednesday.
 
