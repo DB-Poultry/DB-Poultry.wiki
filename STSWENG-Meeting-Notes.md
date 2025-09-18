@@ -2,7 +2,6 @@
 
 ***
 ### DAILY SCRUM - 9/10/2025
-
 * Dark mode is still being implemented in Figma with no code yet. 
 * Design is more focused on darker grays than black.
 * DB is done, and Scrum Master failed to keep track of it kms kms. 
@@ -24,6 +23,7 @@
 * Will make a UI prototype once finished.
 * Mr. Dog did the env stuff and put it in the repo but hasn't tested it yet since he doesn't think it will work yet. 
 * Begin working on MCO1 doc next week.
+
 ### DAILY SCRUM - 9/15/2025
 * What financial reports are we going to show the client?
 * Tables showing supply costs in daily, monthly, and yearly intervals
@@ -32,3 +32,12 @@
 * Will drop the target_weight column in flock
 * We need to work on the MCO1 doc and finish it by Wednesday.
 
+### DAILY SCRUM - 9/18/2025
+
+* SRS to be finished today and be passed later for Sir's comments
+* Dog will finish doing the env files task by this week
+* Dog and Job overlapped tasks HAHAHAHA 
+* Dark Mode UI in progress still
+* ONLY Job is in-charge of CRUD supply functions now, after Zhean merges Job and Dog branch
+* Dog is in-charge of finishing env files and Initialize.kt (Due: September 21)
+* Check Github Issues for the specific taskings for @Job Lozada and @ernesto (dog)
