@@ -45,8 +45,9 @@ The `Supply_Record` has six columns:
 2. `Supply_Type_ID`, it is an integer FK pointing to a `Supply_Type` column, this denotes what type of supply this `Supply_Record` is tracking.
 3. `Added`, is a numerical value that takes any value in the range `[0, 999999999]` with four points of precision. Denotes how much of that supply was added (given by partner businesses, bought, among others).
 4. `Consumed`, is a numerical value that takes any value in the range `[0, 999999999]` with four points of precision. Denotes how much of that supply were consumed or used.
-5. `Retrieved` is a Boolean value that denotes if the remaining (unused) supplies were given back (*retrieved* by) the partner business.
-6. `Price` is a numerical value that takes any value in the range `[0, 999999999]` with four points of precision. Denotes how much of that supply cost per Unit.
+5. `Current_Count` is a numerical value that takes any value in the range `[0, 999999999]` with four points of precision. Denotes the current amount of that supply.
+6. `Retrieved` is a Boolean value that denotes if the remaining (unused) supplies were given back (*retrieved* by) the partner business.
+7. `Price` is a numerical value that takes any value in the range `[0, 999999999]` with four points of precision. Denotes how much of that supply cost per Unit.
 
 ```sql
 CREATE TABLE
@@ -56,6 +57,7 @@ CREATE TABLE
         SR_Date DATE,
         Added NUMERIC(9, 4),
         Consumed NUMERIC(9, 4),
+        Current_Count NUMERIC(12, 4),
         Retrieved BOOLEAN,
         Price NUMERIC(12, 4),
         FOREIGN KEY (Supply_Type_ID) REFERENCES Supply_Type (Supply_Type_ID) ON DELETE CASCADE
