@@ -46,6 +46,7 @@ The `Supply_Record` has six columns:
 3. `Added`, is a numerical value that takes any value in the range `[0, 999999999]` with four points of precision. Denotes how much of that supply was added (given by partner businesses, bought, among others).
 4. `Consumed`, is a numerical value that takes any value in the range `[0, 999999999]` with four points of precision. Denotes how much of that supply were consumed or used.
 5. `Retrieved` is a Boolean value that denotes if the remaining (unused) supplies were given back (*retrieved* by) the partner business.
+6. `Price` is a numerical value that takes any value in the range `[0, 999999999]` with four points of precision. Denotes how much of that supply cost per Unit.
 
 ```sql
 CREATE TABLE
@@ -56,6 +57,7 @@ CREATE TABLE
         Added NUMERIC(9, 4),
         Consumed NUMERIC(9, 4),
         Retrieved BOOLEAN,
+        Price NUMERIC(12, 4),
         FOREIGN KEY (Supply_Type_ID) REFERENCES Supply_Type (Supply_Type_ID) ON DELETE CASCADE
     );
 ```
@@ -65,12 +67,13 @@ The `Supply_Type` allows for dynamically typing a `Supply_Record`; it allows the
 1. `Sypply_Type_ID` (PK; usually abbreviated as `st_ID`), it is set as a `SERIAL` to allow for auto-incrementing the PK.
 2. `Supply_Name` is a `TEXT` field that denotes the type of supply (e.g., Feed, Medicine, among others). This value is not updated and does not change for the entire lifetime of the column. Each `Supply_Name` is unique; that is, for every `Supply_Type` in the database, that is only for a single supply. For instance, if we have a `Supply_Type` with the name "Rice" and another with the name "Chicken Feed" then for every data insert that is a chicken feed, every data insert of chicken feed will be using the `Supply_Type` with the name "Chicken Feed"
 3. `Unit` is a `VARCHAR(12)` field that denotes the unit of measurement used (S.I. units cm or ml; discrete units like sacks or bottles). This value is not updated and does not change for the entire lifetime of the column.
-
+4. 'Image_File_Path' is a 'VARCHAR(255)' field that contains the path of the image that is associated with the supply.
 ```sql
 CREATE TABLE
     Supply_Type (
         Supply_Type_ID SERIAL PRIMARY KEY,
         Supply_Name TEXT UNIQUE NOT NULL CHECK (Supply_Name <> ''),
         Unit VARCHAR(12) NOT NULL CHECK (Unit <> '') 
+        Image_File_Path VARCHAR(255)
     );
 ```
