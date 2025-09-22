@@ -33,7 +33,6 @@
 * We need to work on the MCO1 doc and finish it by Wednesday.
 
 ### DAILY SCRUM - 9/18/2025
-
 * SRS to be finished today and be passed later for Sir's comments
 * Dog will finish doing the env files task by this week
 * Dog and Job overlapped tasks HAHAHAHA 
@@ -41,3 +40,9 @@
 * ONLY Job is in-charge of CRUD supply functions now, after Zhean merges Job and Dog branch
 * Dog is in-charge of finishing env files and Initialize.kt (Due: September 21)
 * Check Github Issues for the specific taskings for @Job Lozada and @ernesto (dog)
+
+### DAILY SCRUM - 9/22/2025
+* Job finished making the CRUD updates for Supply Records to allow for null prices
+* Dark mode should be implemented by the end of the day.
+* Just check the backlogs of the project for Sprint 2 items
+* Sprint 2 reduced by 1 week.
