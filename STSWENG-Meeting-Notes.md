@@ -46,3 +46,12 @@
 * Dark mode should be implemented by the end of the day.
 * Just check the backlogs of the project for Sprint 2 items
 * Sprint 2 reduced by 1 week.
+
+### DAILY SCRUM - 9/25/2025
+* Job hasn't finished crud validation updates and will work on it this weekend. Must use solution plan 
+* Stephen has no progress because the devs have no progress (aka Job)
+* UI is almost finished. Not yet good for testing though
+* Vienn hasn't done anything. But will do exploratory testing today
+* Zhean finished our MCO2 and has asked Sir Alon if it's good to see if we can submit it on Canvas. No comments yet though
+* User flow is done 
+* We will keep the 3 week deadline as this wasn't that productive since we were busy studying arch2. 2 week sprints will be implemented starting sprint 3.
