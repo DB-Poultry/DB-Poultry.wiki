@@ -55,3 +55,13 @@
 * Zhean finished our MCO2 and has asked Sir Alon if it's good to see if we can submit it on Canvas. No comments yet though
 * User flow is done 
 * We will keep the 3 week deadline as this wasn't that productive since we were busy studying arch2. 2 week sprints will be implemented starting sprint 3.
+
+### DAILY SCRUM - 9/27/2025
+* Job finished CRUD updates and Stephen will merge the entire outdated crud functions branch to Dev.
+* Stephen will now have to address Merge conflicts.
+* Zhean and Dog (Also Stephen but he's not assigned here) haven't done anything because they're busy preparing for their conference in Indonesia.
+* They'll be in Indonesia from 11-15.
+* Meg finished the user flow
+* Zhean made a your mom joke and I doubled down, saying, "Haha gottem"
+* Job hasn't done the financial crud and chicken stuff
+* Dark mode UI is now for testing 
