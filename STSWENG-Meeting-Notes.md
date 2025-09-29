@@ -65,3 +65,10 @@
 * Zhean made a your mom joke and I doubled down, saying, "Haha gottem"
 * Job hasn't done the financial crud and chicken stuff
 * Dark mode UI is now for testing 
+
+### DAILY SCRUM - 9/29/2025
+* Job will do financial crud and chicken stuff tonight
+* Mr. Dog has not udpates
+* No UI updates either
+* No updates for most people.
+* We will change all scrum hours to STSWENG time on Monday and Thursday (2:30 pm Monday, 4:15 pm Thursday). Saturday 4:15 pm
