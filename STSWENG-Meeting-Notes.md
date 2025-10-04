@@ -73,3 +73,12 @@
 * No updates for most people.
 * We will change all scrum hours to STSWENG time on Monday and Thursday (2:30 pm Monday, 4:15 pm Thursday). Saturday 4:15 pm
 * I recommend D'Cream for milk tea https://maps.app.goo.gl/cqLn9iRR88soBfPV8
+
+### DAILY SCRUM - 10/04/2025
+* Job will work on his remaining task tomorrow morning.
+* For frontend, SK made a new branch. Code for dashboard in progress
+* Mr. Dog will finish his part next week.
+* Quick Retrospective: we literally reviewed ARCH2 for two weeks.
+* Zhean submitted MCO2
+* Meg also submitted the JTEST thing
+* Sir Alon hasn't responded to any of our damn emails
