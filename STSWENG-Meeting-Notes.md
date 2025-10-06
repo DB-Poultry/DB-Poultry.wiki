@@ -82,3 +82,13 @@
 * Zhean submitted MCO2
 * Meg also submitted the JTEST thing
 * Sir Alon hasn't responded to any of our damn emails
+
+### DAILY SCRUM - 10/06/2025
+* Job did the flock functionality for depleted and alive amount
+* Mr. Dog will finish his part within the week.
+* SK has made some local edits to the UI but hasn't pushed them yet
+* Stephen will check Job's branch while waiting for Mr. Dog
+* Meg will help out with UI
+* Ensuring backups work is done.
+* The CI/CD also finally works
+* SK Keisha to give UI tasks to Meg and Jaztin.
