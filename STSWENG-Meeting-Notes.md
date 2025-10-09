@@ -92,3 +92,15 @@
 * Ensuring backups work is done.
 * The CI/CD also finally works
 * SK Keisha to give UI tasks to Meg and Jaztin.
+
+### DAILY SCRUM - 10/09/2025
+* Financial CRUD and Chicken Flock amout functions are done na.
+* Zhean will just mark them as for testing and msg Stephen about them.
+* Job, SK, Keisha, Meg, and Vienn will have Lasare from October 10 to 11. 
+* Mr. Dog finished his parts 
+* Mr. Dog referred to a Crucifix as a "Crosshair on the wall" Pope Leo XIV excommunicate this man
+* UI is done. 
+* The Java for the UI and the controllers (that haven't been implemented yet) needs to be done. 
+* SK and Keisha will do the remaining controllers.
+* User Flow is done
+* Basically all the remaining items are UI + controllers.
