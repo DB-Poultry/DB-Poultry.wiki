@@ -104,3 +104,12 @@
 * SK and Keisha will do the remaining controllers.
 * User Flow is done
 * Basically all the remaining items are UI + controllers.
+
+### DAILY SCRUM - 10/13/2025
+* "All Korean actors look the same" - Vienna
+* Vienn is very racist towards Koreans
+* No UI updates because nobody gaf about this app bro
+* Most changes are still in SK's local installation and he hasn't pushed anything yet
+* Mr. Dog is done with his tasks na
+* By Wednesday, a lot of UI stuff should be done. Primarily mortality reports.
+* Presentation of app this monday
