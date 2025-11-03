@@ -5,3 +5,7 @@
 [RestoringFromBackup_2828dd5_10062025.md](https://github.com/user-attachments/files/22887669/RestoringFromBackup_2828dd5_10062025.md)
 
 [SUPERUSERInit_074b202_10132025.md](https://github.com/user-attachments/files/22887670/SUPERUSERInit_074b202_10132025.md)
+
+[FlockMortalityReports_e9e50d0_11022025.md](https://github.com/user-attachments/files/23295247/FlockMortalityReports_e9e50d0_11022025.md)
+
+[ChangingFlockMortalityReports_e9e50d0_11022025.md](https://github.com/user-attachments/files/23295250/ChangingFlockMortalityReports_e9e50d0_11022025.md)
