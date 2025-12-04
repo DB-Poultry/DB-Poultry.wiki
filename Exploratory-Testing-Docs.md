@@ -9,3 +9,5 @@
 [FlockMortalityReports_e9e50d0_11022025.md](https://github.com/user-attachments/files/23295247/FlockMortalityReports_e9e50d0_11022025.md)
 
 [ChangingFlockMortalityReports_e9e50d0_11022025.md](https://github.com/user-attachments/files/23295250/ChangingFlockMortalityReports_e9e50d0_11022025.md)
+
+[CreatingFinancialReport_ac81026_12052025.md](https://github.com/user-attachments/files/23939401/CreatingFinancialReport_ac81026_12052025.md)
